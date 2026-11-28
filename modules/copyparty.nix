@@ -76,6 +76,7 @@
           A = [ "fantomitechno" ];
           rwdm = [ "parrot" ];
           rw = [ "editors" ];
+          g = "*";
         };
 
         flags = {
