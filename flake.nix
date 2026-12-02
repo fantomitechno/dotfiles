@@ -2,12 +2,12 @@
   description = "fantomitechno's Nix config";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
     unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -17,12 +17,12 @@
     # };
 
     niri-float-sticky = {
-      url = "github:probeldev/niri-float-sticky?tag=v0.0.8";
+      url = "github:probeldev/niri-float-sticky?ref=v0.0.8";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
     nix4vscode = {
-      url = "github:nix-community/nix4vscode?tag=nix4vscode-v0.0.12";
+      url = "github:nix-community/nix4vscode";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -44,12 +44,12 @@
     # Homelab inputs
 
     copyparty = {
-      url = "github:9001/copyparty?tag=v1.20.16";
+      url = "github:9001/copyparty?ref=v1.20.16";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
     disko = {
-      url = "github:nix-community/disko?tag=v1.20.16";
+      url = "github:nix-community/disko?ref=v1.13.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

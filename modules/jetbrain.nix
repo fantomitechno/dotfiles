@@ -9,7 +9,7 @@ let
 in
 {
   environment.systemPackages = [
-    idea
+    # idea
   ];
 
   programs = {
