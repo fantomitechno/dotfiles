@@ -1,12 +1,13 @@
 {
   pkgs,
+  pkg-unstable,
   ...
 }:
 
 {
-  environment.systemPackages = with pkgs; [
-    fluffychat
-    vesktop
-    signal-desktop
+  environment.systemPackages = [
+    pkgs.fluffychat
+    pkg-unstable.vesktop
+    pkgs.signal-desktop
   ];
 }
