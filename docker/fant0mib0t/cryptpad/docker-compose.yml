@@ -4,8 +4,12 @@ services:
     image: "cryptpad/cryptpad:version-2026.10.0"
     container_name: cryptpad
     restart: unless-stopped
+    userns_mode: "keep-id:uid=1000,gid=100"
+    user: "1000:100"
 
     environment:
+      - USERMAP_UID=1000
+      - USERMAP_GID=100
       - CPAD_MAIN_DOMAIN=https://drive.renoux.dev
       - CPAD_SANDBOX_DOMAIN=https://drive.s.renoux.dev
 
