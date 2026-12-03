@@ -44,7 +44,7 @@
     # Homelab inputs
 
     copyparty = {
-      url = "github:9001/copyparty?ref=v1.20.16";
+      url = "github:9001/copyparty?ref=v1.20.28";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
