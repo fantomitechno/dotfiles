@@ -1,0 +1,13 @@
+name: irc
+services:
+  irc:
+    container_name: irc
+    image: docker.io/znc:1.10
+    restart: unless-stopped
+    volumes:
+      - znc-cfg:/znc-data
+    ports:
+      - "2010:12345"
+
+volumes:
+  znc-cfg:
