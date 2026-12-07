@@ -62,6 +62,22 @@
             };
           };
         };
+        hdd3 = {
+          type = "disk";
+          device = "/dev/disk/by-id/ata-ST16000NE000-2RW103_ZL2Q16WN";
+          content = {
+            type = "gpt";
+            partitions = {
+              zfs = {
+                size = "100%";
+                content = {
+                  type = "zfs";
+                  pool = "storage";
+                };
+              };
+            };
+          };
+        };
       };
 
       # To add new drives... for what to put in here, glhf idk
