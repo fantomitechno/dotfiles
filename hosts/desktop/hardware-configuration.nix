@@ -34,8 +34,15 @@
   };
 
   fileSystems."/mnt/Data" = {
-    device = "/dev/sda1";
-    fsType = "ntfs";
+    device = "/dev/disk/by-uuid/A00879140878EB24";
+    fsType = "ntfs3";
+    options = [
+      "uid=1000"
+      "gid=100"
+      "dmask=022"
+      "fmask=022"
+      "nofail"
+    ];
   };
 
   fileSystems."/boot" = {

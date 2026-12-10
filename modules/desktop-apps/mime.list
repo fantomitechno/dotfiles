@@ -31,3 +31,4 @@ application/zip=org.gnome.FileRoller.desktop;
 application/yaml=codium.desktop;
 application/octet-stream=codium.desktop;
 video/mpeg=codium.desktop;
+text/x-log=codium.desktop;
