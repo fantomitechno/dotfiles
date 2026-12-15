@@ -27,4 +27,6 @@ binds {
     Ctrl+Alt+Delete { quit; }
     Mod+Escape { spawn-sh "wlogout"; }
     Mod+Space { switch-layout "next"; }
+
+    Mod+Z hotkey-overlay-title="My mouse disconnected" { spawn-sh "bluetoothctl scan le"; }
 }
