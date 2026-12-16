@@ -60,6 +60,22 @@ services:
       - 127.0.0.1:4093:9117
     restart: unless-stopped
 
+  # Music
+  lidarr:
+    image: ghcr.io/linuxserver/lidarr:3.1.6
+    container_name: lidarr
+    environment:
+      - PUID=0
+      - PGID=0
+      - TZ=Europe/Paris
+    volumes:
+      - /var/lidarr:/config
+      - /nas/media/music:/music
+      - /nas/downloads:/downloads
+    ports:
+      - 127.0.0.1:4097:8686
+    restart: unless-stopped
+
   # TV Shows
   sonarr:
     image: ghcr.io/linuxserver/sonarr:4.0.20
@@ -78,7 +94,7 @@ services:
 
   # Movies
   radarr:
-    image: ghcr.io/linuxserver/radarr:6.4.4
+    image: ghcr.io/linuxserver/radarr:7.0.3
     container_name: radarr
     environment:
       - PUID=0

@@ -242,6 +242,15 @@ http://bazarr.fantom.home {
   reverse_proxy 127.0.0.1:4096
 }
 
+http://lidarr.fantom.home {
+  import logging bazarr
+
+  @not_local_net not client_ip 172.16.0.0/12
+  abort @not_local_net
+
+  reverse_proxy 127.0.0.1:4097
+}
+
 fantomitechno.dev {
   redir https://simon.renoux.dev{uri}
 }
