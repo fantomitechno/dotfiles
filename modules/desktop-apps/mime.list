@@ -21,6 +21,8 @@ x-scheme-handler/discord-1216669957799018608=discord-1216669957799018608.desktop
 video/mpeg=codium.desktop
 x-scheme-handler/jetbrains=jetbrainsd.desktop
 text/plain=codium.desktop
+audio/vnd.wave=vlc.desktop
+video/mp4=vlc.desktop
 
 [Added Associations]
 image/png=org.gnome.Loupe.desktop;
@@ -32,3 +34,5 @@ application/yaml=codium.desktop;
 application/octet-stream=codium.desktop;
 video/mpeg=codium.desktop;
 text/x-log=codium.desktop;
+audio/vnd.wave=vlc.desktop;
+video/mp4=vlc.desktop;
