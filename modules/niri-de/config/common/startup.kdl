@@ -10,3 +10,4 @@ spawn-sh-at-startup "swayidle -w timeout 900 'swaylock -f' timeout 900 'niri msg
 spawn-at-startup "niri-float-sticky"
 
 spawn-sh-at-startup "vesktop --enable-blink-features=MiddleClickAutoscroll"
+spawn-sh-at-startup "sunshine"
