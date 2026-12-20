@@ -103,8 +103,8 @@
 
         flags = {
           vmaxb = "1t";
-          maxn = "100,1800"; # each IP can upload 250 files in 30 minutes
-          maxb = "200g,120"; # each IP can upload 2gb over 2 minutes
+          #maxn = "100,1800"; # each IP can upload 250 files in 30 minutes
+          #maxb = "200g,120"; # each IP can upload 2gb over 2 minutes
 
           du_who = "auth"; # logged in users can see disk space
         };
