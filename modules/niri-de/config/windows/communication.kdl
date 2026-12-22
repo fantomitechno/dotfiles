@@ -14,6 +14,6 @@ window-rule {
 }
 
 window-rule {
-    match app-id="org.gnome.Fractal"
+    match app-id="fluffychat"
     open-on-workspace "dsc"
 }

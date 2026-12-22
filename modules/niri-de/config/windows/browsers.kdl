@@ -1,16 +1,4 @@
 window-rule {
-    match app-id=r#"brave"#
-    open-maximized true
-    open-on-workspace "brow"
-}
-
-window-rule {
-    match app-id=r#"helium"#
-    open-maximized true
-    open-on-workspace "brow"
-}
-
-window-rule {
     match app-id=r#"zen-twilight"#
     exclude title="Picture-in-Picture"
     open-maximized true

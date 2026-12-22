@@ -5,6 +5,12 @@ window-rule {
 }
 
 window-rule {
+    match app-id="gimp"
+    open-on-workspace "edit"
+    open-maximized true
+}
+
+window-rule {
     match app-id="Audacity"
     open-on-workspace "edit"
 }

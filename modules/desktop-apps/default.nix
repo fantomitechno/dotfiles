@@ -41,8 +41,6 @@ in
     valent
 
     # browser
-    brave
-    flakes.inputs.helium.packages.${system}.default
     flakes.inputs.zen-browser.packages.${system}.twilight
   ];
 
