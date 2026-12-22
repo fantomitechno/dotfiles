@@ -171,12 +171,21 @@ http://jellyfin.fantom.home {
 }
 
 http://music.fantom.home {
-  import logging jellyfin
+  import logging navidrome
   
   @not_local_net not client_ip 172.16.0.0/12
   abort @not_local_net
 
   reverse_proxy 127.0.0.1:4085
+}
+
+http://metadata.fantom.home {
+  import logging metadata
+  
+  @not_local_net not client_ip 172.16.0.0/12
+  abort @not_local_net
+
+  reverse_proxy 127.0.0.1:4086
 }
 
 http://torrent.fantom.home {

@@ -13,5 +13,23 @@ services:
       - "navidrome_data:/data"
       - "/nas/media/music:/music:ro"
 
+  metadata-remote:
+      image: ghcr.io/wow-signal-dev/metadata-remote:latest
+      container_name: metadata-remote
+      ports:
+        - "127.0.0.1:4086:8338"
+      volumes:
+        - "/nas/media/music:/music"
+      environment:
+        - PUID=1000
+        - PGID=100
+        # - SHOW_HIDDEN_FILES=true
+      restart: unless-stopped
+      healthcheck:
+        test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://127.0.0.1:8338/health"]
+        interval: 30s
+        timeout: 10s
+        retries: 3
+        start_period: 40s
 volumes:
   navidrome_data:

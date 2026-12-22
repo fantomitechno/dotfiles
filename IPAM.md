@@ -92,6 +92,7 @@ Global DNS: `fant0mib0t.fantom.home`
 | 4070        | Affine                             | `notes.fantomitechno.dev`                     |
 | 4080        | Jellyfin                           | `jellyfin.fantom.home`                        |
 | 4085        | Navidrome                          | `music.fantom.home`                           |
+| 4086        | metadata-remote                    | `metadata.fantom.home`                        |
 | 4090        | qBittorrent                        | `torrent.fantom.home`                         |
 | 4091        | FlareSolver                        | `flaresolver.fantom.home`                     |
 | 4092        | Prowlarr                           | `prowlarr.fantom.home`                        |
