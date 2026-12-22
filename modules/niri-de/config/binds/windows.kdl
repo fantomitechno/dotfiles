@@ -6,7 +6,7 @@ binds {
 
     // Utility
     Mod+E hotkey-overlay-title="Open Files" { spawn "nautilus"; }
-    Mod+B hotkey-overlay-title="Open Browser" { spawn "helium"; }
+    Mod+B hotkey-overlay-title="Open Browser" { spawn "zen-twilight"; }
     Mod+Return hotkey-overlay-title="Open Calculator" { spawn "gnome-calculator"; }
 
     // Communication

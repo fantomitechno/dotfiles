@@ -23,6 +23,8 @@ in
 
   environment.systemPackages = with pkgs; [
     # media
+    libdvdread
+    libdvdcss
     ffmpeg
     vlc
 
@@ -41,6 +43,7 @@ in
     # browser
     brave
     flakes.inputs.helium.packages.${system}.default
+    flakes.inputs.zen-browser.packages.${system}.twilight
   ];
 
   networking.firewall = {

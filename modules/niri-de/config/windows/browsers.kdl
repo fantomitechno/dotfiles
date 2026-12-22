@@ -9,3 +9,10 @@ window-rule {
     open-maximized true
     open-on-workspace "brow"
 }
+
+window-rule {
+    match app-id=r#"zen-twilight"#
+    exclude title="Picture-in-Picture"
+    open-maximized true
+    open-on-workspace "brow"
+}

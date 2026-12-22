@@ -11,11 +11,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # millennium = {
-    #   url = "github:SteamClientHomebrew/Millennium/next?dir=packages/nix";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
-
     niri-float-sticky = {
       url = "github:probeldev/niri-float-sticky?ref=v0.0.8";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -38,7 +33,15 @@
 
     helium = {
       url = "github:AlvaroParker/helium-nix";
-      inputs.nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+      inputs.nixpkgs.follows = "unstable";
+    };
+
+    zen-browser = {
+      url = "github:0xc000022070/zen-browser-flake";
+      inputs = {
+        nixpkgs.follows = "unstable";
+        home-manager.follows = "";
+      };
     };
 
     # Homelab inputs

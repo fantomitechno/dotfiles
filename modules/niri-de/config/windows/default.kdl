@@ -35,8 +35,17 @@ window-rule {
 
 window-rule {
     match title="Picture in picture"
+    match title="Picture-in-Picture"
     open-floating true
     open-focused false
     default-floating-position x=100 y=100 relative-to="bottom-right"
-    tiled-state true
+    default-window-height { proportion 0.20; }
+    default-column-width { proportion 0.20; }
+    opacity 0.75
+}
+
+window-rule {
+    match title="Picture in picture" is-focused=true
+    match title="Picture-in-Picture" is-focused=true
+    opacity 1.0
 }
